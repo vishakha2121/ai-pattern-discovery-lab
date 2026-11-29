@@ -54366,38 +54366,3 @@ Uske baad wapas git push origin main chala do.
 Ab jao aur GitHub page refresh karke dekho, tumhara README wahan chamak raha hoga! ✨
 
 giginore file
-Bhai, yeh rahi aapke project ke liye ekdum perfect .gitignore file.
-
-Yeh file bahut zaroori hai kyunki isse hum Git ko bolte hain ki kaunsi files (jaise node_modules, venv, .env passwords) GitHub par upload nahi karni hain.
-
-Apne project ke sabse main folder (root folder) mein ek nayi file banao jiska naam exactly .gitignore ho (aage koi .txt ya .md mat lagana). Aur neeche diya gaya code usme copy-paste kar do:
-
-gitignore
-# ==========================================
-# 1. Python / Backend
-# ==========================================
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# Virtual Environments
-venv/
-env/
