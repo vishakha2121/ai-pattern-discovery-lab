@@ -47621,38 +47621,3 @@ dist-ssr/
 *.swo
 *~
 .DS_Store
-Thumbs.db
-
-# ==========================================
-# 4. Project Specific (Storage & Reports)
-# ==========================================
-# Uploaded datasets by users
-backend/storage/uploads/*
-!backend/storage/uploads/.gitkeep
-
-# Generated PDF/CSV reports
-backend/storage/reports/*
-!backend/storage/reports/.gitkeep
-
-# Generated Plots/Charts
-backend/storage/plots/*
-!backend/storage/plots/.gitkeep
-
-# Ignore any test scripts or temp files
-*.log
-*.tmp
-temp/
-tmp/
-
-# ==========================================
-# 5. Google Gemini API Keys
-# ==========================================
-# Make sure your API keys are NEVER pushed. 
-# Keep them in .env file only.
-credentials.json
-secrets.json
-💡 Isme kya kya cover kiya gaya hai:
-.env & API Keys: Sabse important! Aapki Gemini API key aur passwords kabhi GitHub par nahi jayenge.
-
-venv/ & node_modules/: Ye folders bahut bhaari (heavy) hote hain, inko upload karne me time waste hota hai.
-
